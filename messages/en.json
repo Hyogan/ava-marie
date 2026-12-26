@@ -1,0 +1,36 @@
+{
+  "Metadata": {
+    "title": "Ava Marie Gandhi | Audiovisual Translator",
+    "description": "French–English audiovisual translator specializing in subtitling, transcription, translation and localization."
+  },
+  "Navigation": {
+    "services": "Services",
+    "work": "Selected work",
+    "comics": "Comics",
+    "experience": "Experience",
+    "contact": "Contact",
+    "startProject": "Start a project",
+    "availability": "Open to remote projects"
+  },
+
+
+  "Hero": {
+    "availability": "Open to remote projects",
+    "title": "Words with purpose",
+    "description": "I’m Ava, a French–English audiovisual translator. I turn spoken stories into subtitles, transcripts and translations that read as if they were written in the viewer’s own language.",
+    "primaryCta": "Start a project",
+    "secondaryCta": "Watch the demo",
+    "specialties": "My specialties",
+    "tags": [
+      "Translation",
+      "Subtitling",
+      "Transcription",
+      "Subtitle QA",
+      "Localization"
+    ],
+    "portraitAlt": "Ava Marie Gandhi smiling, black and white portrait",
+    "scroll": "Scroll to explore",
+    "footerNote": "Translation · Subtitling · Transcription"
+  }
+
+}

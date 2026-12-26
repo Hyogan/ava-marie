@@ -1,0 +1,35 @@
+{
+  "Metadata": {
+    "title": "Ava Marie Gandhi | Traductrice audiovisuelle",
+    "description": "Traductrice audiovisuelle français–anglais spécialisée en sous-titrage, transcription, traduction et localisation."
+  },
+  "Navigation": {
+    "services": "Services",
+    "work": "Projets",
+    "comics": "Bandes dessinées",
+    "experience": "Expérience",
+    "contact": "Contact",
+    "startProject": "Démarrer un projet",
+    "availability": "Disponible pour des projets à distance"
+  },
+
+  "Hero": {
+    "availability": "Disponible pour des projets à distance",
+    "title": "Des mots qui ont du sens",
+    "description": "Je suis Ava, traductrice audiovisuelle français–anglais. Je transforme les histoires racontées en sous-titres, transcriptions et traductions qui semblent avoir été écrits directement dans la langue du spectateur.",
+    "primaryCta": "Démarrer un projet",
+    "secondaryCta": "Voir la démonstration",
+    "specialties": "Mes spécialités",
+    "tags": [
+      "Traduction",
+      "Sous-titrage",
+      "Transcription",
+      "Révision de sous-titres",
+      "Localisation"
+    ],
+    "portraitAlt": "Portrait en noir et blanc d’Ava Marie Gandhi souriante",
+    "scroll": "Défiler pour explorer",
+    "footerNote": "Traduction · Sous-titrage · Transcription"
+  }
+
+}
