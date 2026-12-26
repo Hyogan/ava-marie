@@ -13,7 +13,6 @@
     "availability": "Open to remote projects"
   },
 
-
   "Hero": {
     "availability": "Open to remote projects",
     "title": "Words with purpose",
@@ -31,6 +30,53 @@
     "portraitAlt": "Ava Marie Gandhi smiling, black and white portrait",
     "scroll": "Scroll to explore",
     "footerNote": "Translation · Subtitling · Transcription"
+  },
+  "Intro2": {
+    "eyebrow": "A little about my work",
+    "title": "Bridging languages, bringing stories to life",
+    "description": "Every project starts with listening. I care about rhythm, tone and the few seconds a viewer has to read a line. My work brings together linguistic accuracy and the practical details that make a translation feel natural on screen.",
+    "languagesLabel": "Language pairs",
+    "languages": "English ↔ French",
+    "approachLabel": "Working style",
+    "approach": "Remote-first · Detail-minded",
+    "metrics": {
+      "fuzu": "French audio files transcribed",
+      "projects": "Transcription and revision projects",
+      "ted": "TED Talks subtitled in French",
+      "eliteTransFr": "French audio files for EliteTrans",
+      "eliteTransEn": "English audio files transcribed"
+    }
+  },
+  "Intro": {
+    "imageAlt": "Illustration of a film strip, clapperboard, headphones and globe",
+    "title": "Bridging languages, bringing stories to life",
+    "description": "Every project starts with listening. I care about rhythm, tone and the few seconds a viewer has to read a line.",
+    "metrics": {
+      "projects": "transcription and revision projects",
+      "ted": "TED Talks subtitled in French",
+      "eliteTransFr": "French audio files for EliteTrans",
+      "eliteTransEn": "English audio files transcribed"
+    }
+  },
+   "SubtitleDemo": {
+    "eyebrow": "A closer look at the craft",
+    "title": "See a subtitle come to life",
+    "description": "A quick demo of English dialogue becoming timed French subtitles. Press play.",
+    "play": "Play the demo",
+    "pause": "Pause the demo",
+    "seek": "Seek through the subtitle demonstration",
+    "playerLabel": "Demo · English → French subtitling · 0:16",
+    "english": {
+      "line1": "All your Otaku events, under one roof",
+      "line2": "Otaku Kamer",
+      "line3": "Organizing or attending pop culture, manga and gaming events in Cameroon?",
+      "line4": "Discover how Otaku Kamer transforms your events in just a few clicks!"
+    },
+    "french": {
+      "line1": "Tous vos événements otaku, sous un même toit",
+      "line2": "Otaku Kamer",
+      "line3": "Vous organisez ou participez à des événements pop culture, manga et gaming au Cameroun ?",
+      "line4": "Découvrez comment Otaku Kamer transforme vos événements en quelques clics !"
+    }
   }
-
 }

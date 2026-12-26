@@ -140,3 +140,10 @@ h6 {
     transition-duration: 0.01ms !important;
   }
 }
+
+
+@keyframes waveform {
+  to {
+    transform: scaleY(0.35);
+  }
+}

@@ -30,6 +30,53 @@
     "portraitAlt": "Portrait en noir et blanc d’Ava Marie Gandhi souriante",
     "scroll": "Défiler pour explorer",
     "footerNote": "Traduction · Sous-titrage · Transcription"
+  },
+  "Intro2": {
+    "eyebrow": "Quelques mots sur mon travail",
+    "title": "Relier les langues, donner vie aux histoires",
+    "description": "Chaque projet commence par une écoute attentive. Je veille au rythme, au ton et à ces quelques secondes dont dispose le spectateur pour lire une ligne. Mon travail associe précision linguistique et maîtrise technique pour produire des traductions naturelles à l’écran.",
+    "languagesLabel": "Combinaison linguistique",
+    "languages": "Anglais ↔ Français",
+    "approachLabel": "Ma façon de travailler",
+    "approach": "À distance · Souci du détail",
+    "metrics": {
+      "fuzu": "Fichiers audio français transcrits",
+      "projects": "Projets de transcription et de révision",
+      "ted": "Conférences TED sous-titrées en français",
+      "eliteTransFr": "Fichiers audio français pour EliteTrans",
+      "eliteTransEn": "Fichiers audio anglais transcrits"
+    }
+  },
+  "Intro": {
+    "imageAlt": "Illustration d’une pellicule, d’un clap de cinéma, d’un casque audio et d’un globe",
+    "title": "Relier les langues, donner vie aux histoires",
+    "description": "Chaque projet commence par une écoute attentive. Je veille au rythme, au ton et à ces quelques secondes dont dispose le spectateur pour lire une ligne.",
+    "metrics": {
+      "projects": "projets de transcription et de révision",
+      "ted": "conférences TED sous-titrées en français",
+      "eliteTransFr": "fichiers audio français pour EliteTrans",
+      "eliteTransEn": "fichiers audio anglais transcrits"
+    }
+  },
+  "SubtitleDemo": {
+    "eyebrow": "Un aperçu de mon savoir-faire",
+    "title": "Voyez un sous-titre prendre vie",
+    "description": "Une courte démonstration du passage d’un dialogue anglais à des sous-titres français synchronisés. Appuyez sur lecture.",
+    "play": "Lire la démonstration",
+    "pause": "Mettre en pause",
+    "seek": "Parcourir la démonstration",
+    "playerLabel": "Démo · Sous-titrage anglais → français · 0:16",
+    "english": {
+      "line1": "All your Otaku events, under one roof",
+      "line2": "Otaku Kamer",
+      "line3": "Organizing or attending pop culture, manga and gaming events in Cameroon?",
+      "line4": "Discover how Otaku Kamer transforms your events in just a few clicks!"
+    },
+    "french": {
+      "line1": "Tous vos événements otaku, sous un même toit",
+      "line2": "Otaku Kamer",
+      "line3": "Vous organisez ou participez à des événements pop culture, manga et gaming au Cameroun ?",
+      "line4": "Découvrez comment Otaku Kamer transforme vos événements en quelques clics !"
+    }
   }
-
 }
