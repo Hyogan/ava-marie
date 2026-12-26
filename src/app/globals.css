@@ -147,3 +147,109 @@ h6 {
     transform: scaleY(0.35);
   }
 }
+
+@keyframes waveform-bar {
+  from {
+    height: 18%;
+  }
+  to {
+    height: 100%;
+  }
+}
+
+@keyframes translation-type {
+  0% {
+    width: 0;
+  }
+  60%,
+  100% {
+    width: 5.6em;
+  }
+}
+
+@keyframes timeline-scan {
+  from {
+    left: 2%;
+  }
+  to {
+    left: 96%;
+  }
+}
+
+@keyframes check-draw {
+  0% {
+    stroke-dashoffset: 60;
+  }
+  50%,
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+.process-step {
+  opacity: 0.35;
+  transform: translateY(26px);
+  transition:
+    opacity 0.7s ease,
+    transform 0.7s ease;
+}
+
+.process-active .process-step {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.process-active .process-step > div:first-child {
+  background: #E5222F;
+  color: white;
+}
+
+.process-track-fill {
+  transition: transform 3.6s linear;
+}
+
+.process-track-dot {
+  opacity: 0;
+}
+
+.process-active .process-track-fill {
+  transform: scaleX(1);
+}
+
+.process-active .process-track-dot {
+  opacity: 1;
+  animation: process-dot-run 3.6s linear forwards;
+}
+
+@keyframes process-dot-run {
+  to {
+    left: calc(100% - 17px);
+  }
+}
+
+@media (max-width: 767px) {
+  .process-step {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .process-step,
+  .process-track-fill,
+  .process-track-dot,
+  .process-step *,
+  .process-step svg path {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .process-step {
+    opacity: 1;
+    transform: none;
+  }
+
+  .process-track-fill {
+    transform: scaleX(1);
+  }
+}

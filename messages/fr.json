@@ -78,5 +78,95 @@
       "line3": "Vous organisez ou participez à des événements pop culture, manga et gaming au Cameroun ?",
       "line4": "Découvrez comment Otaku Kamer transforme vos événements en quelques clics !"
     }
+  },
+  "About": {
+    "title": "Je crois que chaque mot peut rapprocher les gens",
+    "paragraph1": "Je suis traductrice audiovisuelle français–anglais, avec une expérience pratique en sous-titrage, transcription, traduction et assurance qualité linguistique.",
+    "paragraph2": "J’ai travaillé sur des projets pour des agences de traduction et des prestataires de services linguistiques, dans les domaines de l’audiovisuel, des contenus éducatifs, des extraits de films, de l’animation et des enregistrements audio.",
+    "paragraph3": "Mon travail couvre la traduction et la révision de sous-titres, la synchronisation, la transcription, le timecoding et la révision linguistique, sur différents formats et types de projets.",
+    "greeting": "Hello ! Bonjour !",
+    "portraitAlt": "Portrait en noir et blanc d’Ava Marie Gandhi souriante",
+    "atAGlance": "En bref",
+    "highlights": {
+      "subtitlingTitle": "Sous-titrage",
+      "subtitlingText": "Un français naturel, lisible et synchronisé.",
+      "transcriptionTitle": "Transcription",
+      "transcriptionText": "Des contenus propres, identifiés et horodatés.",
+      "qualityTitle": "Qualité",
+      "qualityText": "Chaque fichier est révisé avant livraison."
+    },
+    "facts": {
+      "languages": "Français–anglais, anglais–français",
+      "location": "Basée à Limbe, au Cameroun",
+      "workingStyle": "À distance, habituée aux agences",
+      "content": "Animation, éducation, conférences, audio",
+      "tools": "Subtitle Edit et outils d’annotation"
+    }
+  },
+  "Services": {
+    "title": "Mes domaines d’expertise",
+    "description": "Quatre domaines qui couvrent tout le parcours, de l’audio brut à un livrable français soigné et vérifié. Survolez une carte ou touchez-la pour découvrir les détails.",
+    "tapToExplore": "Toucher pour découvrir +",
+    "tapToClose": "Fermer −",
+    "subtitling": {
+      "title": "Traduction audiovisuelle et sous-titrage",
+      "description": "Des sous-titres adaptés à l’écran et au rythme de parole, avec un français naturel.",
+      "items": [
+        "Traduction de sous-titres de l’anglais vers le français",
+        "Révision et correction de sous-titres",
+        "Synchronisation des sous-titres",
+        "Sous-titres SDH et sous-titrage pour sourds et malentendants"
+      ]
+    },
+    "localization": {
+      "title": "Traduction et localisation",
+      "description": "Des textes et des bandes dessinées adaptés aux lecteurs francophones, sans traduction mot à mot.",
+      "items": [
+        "Traduction de l’anglais vers le français",
+        "Relecture et révision",
+        "Post-édition de traduction automatique",
+        "Traduction de bandes dessinées"
+      ]
+    },
+    "transcription": {
+      "title": "Transcription et timecoding",
+      "description": "Des transcriptions précises et soignées en français et en anglais, identifiées et horodatées.",
+      "items": [
+        "Transcription audio et vidéo",
+        "Timecoding et horodatage",
+        "Révision et relecture de transcriptions",
+        "Évaluation de la qualité audio"
+      ]
+    },
+    "qa": {
+      "title": "Assurance qualité linguistique et services linguistiques IA",
+      "description": "Un regard expert supplémentaire sur les sous-titres, les transcriptions et les données linguistiques françaises.",
+      "items": [
+        "Assurance qualité linguistique",
+        "Contrôle qualité des sous-titres",
+        "Évaluation linguistique de contenus IA",
+        "Évaluation de données linguistiques françaises"
+      ]
+    }
+  },
+  "Process": {
+    "title": "Les étapes d’un projet de sous-titrage",
+    "description": "Le même souci du détail pour chaque fichier, d’une courte vidéo promotionnelle à un épisode complet.",
+    "listen": {
+      "title": "Écouter et repérer",
+      "description": "Je visionne l’intégralité du contenu, puis je repère le début et la fin de chaque sous-titre."
+    },
+    "translate": {
+      "title": "Traduire",
+      "description": "Je rédige un français naturel qui préserve le ton, l’humour et l’intention du contenu original."
+    },
+    "sync": {
+      "title": "Synchroniser",
+      "description": "Je vérifie le minutage à l’aide de la forme d’onde et veille à maintenir une vitesse de lecture (CPS) confortable."
+    },
+    "deliver": {
+      "title": "Vérifier et livrer",
+      "description": "Je vérifie la longueur des lignes, la ponctuation et la cohérence, puis je livre un fichier .srt propre."
+    }
   }
 }

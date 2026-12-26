@@ -58,7 +58,7 @@
       "eliteTransEn": "English audio files transcribed"
     }
   },
-   "SubtitleDemo": {
+  "SubtitleDemo": {
     "eyebrow": "A closer look at the craft",
     "title": "See a subtitle come to life",
     "description": "A quick demo of English dialogue becoming timed French subtitles. Press play.",
@@ -77,6 +77,96 @@
       "line2": "Otaku Kamer",
       "line3": "Vous organisez ou participez à des événements pop culture, manga et gaming au Cameroun ?",
       "line4": "Découvrez comment Otaku Kamer transforme vos événements en quelques clics !"
+    }
+  },
+  "About": {
+    "title": "I believe every word can bring people together",
+    "paragraph1": "I’m a professional French–English audiovisual translator with hands-on experience in subtitling, transcription, translation and linguistic quality assurance.",
+    "paragraph2": "I’ve worked on projects for translation agencies and language service providers, covering audiovisual content, educational materials, film excerpts, animation and audio recordings.",
+    "paragraph3": "My work spans subtitle translation, editing, synchronization, transcription, timecoding and linguistic review, across many content formats and project requirements.",
+    "greeting": "Hello ! Bonjour !",
+    "portraitAlt": "Ava Marie Gandhi smiling, black and white portrait",
+    "atAGlance": "At a glance",
+    "highlights": {
+      "subtitlingTitle": "Subtitling",
+      "subtitlingText": "Timed, readable, natural French.",
+      "transcriptionTitle": "Transcription",
+      "transcriptionText": "Labelled, timestamped, clean.",
+      "qualityTitle": "Quality",
+      "qualityText": "Every file reviewed before delivery."
+    },
+    "facts": {
+      "languages": "French–English, English–French",
+      "location": "Based in Limbe, Cameroon",
+      "workingStyle": "Remote-first, agency friendly",
+      "content": "Animation, education, talks, audio",
+      "tools": "Subtitle Edit and annotation tools"
+    }
+  },
+  "Services": {
+    "title": "What I do best",
+    "description": "Four areas, covering the full journey from raw audio to a polished, reviewed French deliverable. Hover or tap a card to open it.",
+    "tapToExplore": "Tap to explore +",
+    "tapToClose": "Close −",
+    "subtitling": {
+      "title": "Audiovisual translation and subtitling",
+      "description": "Subtitles that fit the screen and the speaker’s timing, with natural dialogue in French.",
+      "items": [
+        "English-to-French subtitle translation",
+        "Subtitle editing and review",
+        "Subtitle synchronization",
+        "SDH / closed captioning"
+      ]
+    },
+    "localization": {
+      "title": "Translation and localization",
+      "description": "Texts and comics adapted for French readers, not converted word by word.",
+      "items": [
+        "English-to-French translation",
+        "Proofreading and editing",
+        "Machine translation post-editing",
+        "Comics translation"
+      ]
+    },
+    "transcription": {
+      "title": "Transcription and timecoding",
+      "description": "Clean, accurate transcripts in French and English, labelled and timed.",
+      "items": [
+        "Audio and video transcription",
+        "Timecoding and timestamping",
+        "Transcript editing and proofreading",
+        "Audio quality assessment"
+      ]
+    },
+    "qa": {
+      "title": "Linguistic QA and AI language services",
+      "description": "A second pair of expert eyes on subtitles, transcripts and French language data.",
+      "items": [
+        "Linguistic quality assurance",
+        "Subtitle quality control",
+        "AI linguistic evaluation",
+        "French language data evaluation"
+      ]
+    }
+  },
+  "Process": {
+    "title": "How a subtitle project flows",
+    "description": "The same care on every file, from a two-minute promo to a full episode.",
+    "listen": {
+      "title": "Listen and spot",
+      "description": "I watch the whole file, then spot where each subtitle starts and ends."
+    },
+    "translate": {
+      "title": "Translate",
+      "description": "I write natural French that keeps the tone, humor and intent of the original."
+    },
+    "sync": {
+      "title": "Time and sync",
+      "description": "I check timing against the waveform and keep reading speed (CPS) comfortable."
+    },
+    "deliver": {
+      "title": "QA and deliver",
+      "description": "I review line length, punctuation and consistency, then deliver a clean .srt file."
     }
   }
 }
