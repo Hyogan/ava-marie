@@ -146,7 +146,7 @@ export function SubtitleDemo() {
                       playing ? "animate-[waveform_1s_ease-in-out_infinite_alternate]" : ""
                     }`}
                     style={{
-                      height: `${height}%`,
+                      height: `${Number(height).toFixed(3)}%`,
                       animationDelay: `${(index % 9) * 0.11}s`,
                     }}
                   />

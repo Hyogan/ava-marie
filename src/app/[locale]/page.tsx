@@ -5,7 +5,7 @@ import { IntroSection } from "@/components/sections/intro-section";
 import { SubtitleDemo } from "@/components/sections/subtitle-demo";
 import { ServicesSection } from "@/components/sections/services-section";
 import { ProcessSection } from "@/components/sections/process-section";
-
+import SelectedWorkSection from "@/components/sections/selected-work-section";
 export default function HomePage() {
   
   return (
@@ -18,6 +18,7 @@ export default function HomePage() {
         <AboutSection />
         <ServicesSection />
         <ProcessSection />
+        <SelectedWorkSection />
       </main>
     </>
   );
