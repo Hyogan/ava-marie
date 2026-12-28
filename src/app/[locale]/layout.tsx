@@ -7,7 +7,7 @@ import { notFound } from "next/navigation";
 import { ThemeProvider } from "@/components/theme-provider";
 import { routing } from "@/i18n/routing";
 import "./../globals.css";
-
+import Script from "next/script";
 const outfit = Outfit({
   variable: "--font-outfit",
   subsets: ["latin"],

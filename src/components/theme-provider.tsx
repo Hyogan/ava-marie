@@ -1,3 +1,4 @@
+
 "use client";
 
 import {
@@ -26,7 +27,11 @@ function applyTheme(theme: Theme) {
   ).matches;
 
   const resolvedTheme =
-    theme === "system" ? (systemDark ? "dark" : "light") : theme;
+    theme === "system"
+      ? systemDark
+        ? "dark"
+        : "light"
+      : theme;
 
   document.documentElement.classList.toggle(
     "dark",
@@ -36,43 +41,60 @@ function applyTheme(theme: Theme) {
   document.documentElement.dataset.theme = resolvedTheme;
 }
 
-export function ThemeProvider({ children }: { children: ReactNode }) {
+function getStoredTheme(): Theme {
+  const storedTheme = localStorage.getItem("ava-theme");
+
+  if (
+    storedTheme === "light" ||
+    storedTheme === "dark" ||
+    storedTheme === "system"
+  ) {
+    return storedTheme;
+  }
+
+  return "system";
+}
+
+export function ThemeProvider({
+  children,
+}: {
+  children: ReactNode;
+}) {
   const [theme, setThemeState] = useState<Theme>("system");
 
+  // Load saved preference after hydration
   useEffect(() => {
-    const storedTheme = localStorage.getItem("ava-theme");
+    const storedTheme = getStoredTheme();
+    setThemeState(storedTheme);
+  }, []);
 
-    const initialTheme: Theme =
-      storedTheme === "light" ||
-      storedTheme === "dark" ||
-      storedTheme === "system"
-        ? storedTheme
-        : "system";
+  // Apply theme whenever it changes
+  useEffect(() => {
+    applyTheme(theme);
+  }, [theme]);
 
-    setThemeState(initialTheme);
-    applyTheme(initialTheme);
-
+  // Listen for operating system theme changes
+  useEffect(() => {
     const mediaQuery = window.matchMedia(
       "(prefers-color-scheme: dark)"
     );
 
-    const handleSystemChange = () => {
-      if (initialTheme === "system") {
+    const handleChange = () => {
+      if (theme === "system") {
         applyTheme("system");
       }
     };
 
-    mediaQuery.addEventListener("change", handleSystemChange);
+    mediaQuery.addEventListener("change", handleChange);
 
     return () => {
-      mediaQuery.removeEventListener("change", handleSystemChange);
+      mediaQuery.removeEventListener("change", handleChange);
     };
-  }, []);
+  }, [theme]);
 
   const setTheme = useCallback((nextTheme: Theme) => {
     localStorage.setItem("ava-theme", nextTheme);
     setThemeState(nextTheme);
-    applyTheme(nextTheme);
   }, []);
 
   return (
