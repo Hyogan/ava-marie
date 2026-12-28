@@ -369,7 +369,7 @@
     "description": "Send me the file and the deadline. I’ll tell you how I can help.",
     "button": "Start a project"
   },
-   "Tools": {
+  "Tools": {
     "title": "The tools I work in",
     "description": "I’m comfortable moving between subtitle editors, translation platforms and audio annotation tools, and delivering in the format you need.",
     "items": {
@@ -410,6 +410,33 @@
         "question": "How do we start?",
         "answer": "Send me the file or a short description, the languages, and your deadline. I’ll reply with how I can help."
       }
+    }
+  },
+  "Contact": {
+    "title": "Let’s create a bridge together",
+    "question": "What do you need?",
+    "button": "Email Ava",
+    "emailLabel": "Email",
+    "phoneLabel": "Phone",
+    "locationLabel": "Location",
+    "location": "Limbe, Cameroon. Open to remote.",
+    "services": {
+      "subtitling": "Subtitling",
+      "translation": "Translation",
+      "transcription": "Transcription",
+      "subtitleQA": "Subtitle QA",
+      "comics": "Comics"
+    }
+  },
+  "Footer": {
+    "copyright": "© 2026 Ava Marie Gandhi. Behind every word, subtitle and transcript is a voice worth hearing clearly.",
+    "navigationLabel": "Footer navigation",
+    "links": {
+      "services": "Services",
+      "work": "Work",
+      "comics": "Comics",
+      "experience": "Experience",
+      "contact": "Contact"
     }
   }
 }

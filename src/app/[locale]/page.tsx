@@ -13,6 +13,8 @@ import WhyWorkSection from "@/components/sections/why-work-section";
 import CtaBanner from "@/components/sections/cta-banner";
 import ToolsSection from "@/components/sections/tools-section";
 import FaqSection from "@/components/sections/faq-section";
+import SiteFooter from "@/components/layout/site-footer";
+import ContactSection from "@/components/sections/contact-section";
 export default function HomePage() {
   return (
     <>
@@ -32,6 +34,8 @@ export default function HomePage() {
         <CtaBanner />
         <ToolsSection />
         <FaqSection />
+        <ContactSection />
+        <SiteFooter />
       </main>
     </>
   );

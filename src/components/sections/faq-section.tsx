@@ -18,7 +18,7 @@ export default function FaqSection() {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
 
   return (
-    <section id="faq" className="mt-25 pb-4">
+    <section id="faq" className="mt-25 pb-4 mx-auto w-full max-w-285 px-6">
       <div className="mx-auto grid max-w-7xl grid-cols-1 gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
         <header>
           <h2 className="font-heading text-[clamp(2rem,3.4vw,2.8rem)] font-bold tracking-tight text-foreground">
@@ -34,7 +34,7 @@ export default function FaqSection() {
             return (
               <article
                 key={question}
-                className="border-b border-border"
+                className="border-b border-border cursor-pointer"
               >
                 <button
                   type="button"
@@ -43,9 +43,9 @@ export default function FaqSection() {
                   onClick={() =>
                     setOpenIndex(isOpen ? null : index)
                   }
-                  className="flex w-full items-center justify-between gap-6 py-6 text-left"
+                  className="flex cursor-pointer w-full items-center justify-between gap-6 py-6 text-left"
                 >
-                  <span className="font-heading text-lg font-semibold text-foreground sm:text-xl">
+                  <span className="font-heading cursor-pointer text-lg font-semibold text-foreground sm:text-xl">
                     {t(`items.${question}.question`)}
                   </span>
 

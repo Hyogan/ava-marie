@@ -411,5 +411,32 @@
         "answer": "Envoyez-moi votre fichier ou une courte description, les langues concernées et votre échéance. Je vous répondrai en vous expliquant comment je peux vous aider."
       }
     }
+  },
+   "Contact": {
+    "title": "Construisons un pont ensemble",
+    "question": "De quoi avez-vous besoin ?",
+    "button": "Écrire à Ava",
+    "emailLabel": "E-mail",
+    "phoneLabel": "Téléphone",
+    "locationLabel": "Localisation",
+    "location": "Limbe, Cameroun. Disponible à distance.",
+    "services": {
+      "subtitling": "Sous-titrage",
+      "translation": "Traduction",
+      "transcription": "Transcription",
+      "subtitleQA": "Contrôle qualité des sous-titres",
+      "comics": "Bandes dessinées"
+    }
+  },
+  "Footer": {
+    "copyright": "© 2026 Ava Marie Gandhi. Derrière chaque mot, chaque sous-titre et chaque transcription se trouve une voix qui mérite d’être entendue clairement.",
+    "navigationLabel": "Navigation de pied de page",
+    "links": {
+      "services": "Services",
+      "work": "Réalisations",
+      "comics": "BD",
+      "experience": "Expérience",
+      "contact": "Contact"
+    }
   }
 }
