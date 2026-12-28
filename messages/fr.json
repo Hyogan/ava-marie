@@ -267,7 +267,7 @@
     "frenchAlt": "Traduction française de la planche numéro {panel}",
     "disclaimer": "Exercice de traduction indépendant et non commercial utilisant des extraits du webcomic I Love Yoo. Cette traduction n’est ni officielle ni autorisée et n’est pas affiliée à la créatrice ou aux ayants droit."
   },
-    "Experience": {
+  "Experience": {
     "title": "Là où j’ai mis mes compétences en pratique",
     "intro": "Un aperçu de mon expérience professionnelle.",
     "illustrationAlt": "Illustration d’un lecteur vidéo affichant les sous-titres Hello et Bonjour",
@@ -310,6 +310,106 @@
       "eliteFrench": "Fichiers français pour EliteTrans",
       "words": "Mots traduits de l’anglais vers le français",
       "ted": "Conférences TED sous-titrées"
+    }
+  },
+  "ContentTypes": {
+    "eyebrow": "Formats et récits",
+    "title": "Les contenus sur lesquels j’ai travaillé",
+    "intro": "Chaque format appelle une voix différente, des plaisanteries d’un dessin animé aux grandes idées d’une conférence.",
+    "items": {
+      "animation": {
+        "title": "Séries animées",
+        "description": "Dialogues rapides, humour et chansons avec un minutage précis."
+      },
+      "education": {
+        "title": "Contenus pédagogiques",
+        "description": "Un français clair et précis, adapté aux apprenants."
+      },
+      "film": {
+        "title": "Extraits de films",
+        "description": "Des sous-titres qui respectent le ton et le sous-texte."
+      },
+      "talks": {
+        "title": "Conférences et TED",
+        "description": "Des idées à partager, dans un français naturel et oral."
+      },
+      "audio": {
+        "title": "Enregistrements audio",
+        "description": "Entretiens et discussions, avec identification des intervenants."
+      },
+      "comics": {
+        "title": "BD et vidéos promotionnelles",
+        "description": "Bulles de dialogue et courtes vidéos de marque adaptées au public francophone."
+      }
+    }
+  },
+  "WhyWork": {
+    "title": "Pourquoi travailler avec moi",
+    "items": {
+      "quality": {
+        "title": "Un contrôle qualité rigoureux",
+        "description": "Je vérifie le minutage, la longueur des lignes, la vitesse de lecture et la cohérence avant chaque livraison."
+      },
+      "formats": {
+        "title": "Des formats variés",
+        "description": "Sous-titres, transcriptions, traductions, bandes dessinées et évaluation linguistique de contenus IA : un seul interlocuteur pour ces différents besoins."
+      },
+      "tools": {
+        "title": "Maîtrise des outils",
+        "description": "Subtitle Edit, la plateforme TED et les outils d’annotation audio font partie de mon travail quotidien."
+      },
+      "remote": {
+        "title": "Travail à distance",
+        "description": "Je collabore avec des agences et des prestataires linguistiques sur différents fuseaux horaires, avec une communication claire."
+      }
+    }
+  },
+  "CtaBanner": {
+    "title": "Une vidéo, une conférence ou une BD à traduire en français ?",
+    "description": "Envoyez-moi votre fichier et votre échéance. Je vous dirai comment je peux vous aider.",
+    "button": "Démarrer un projet"
+  },
+  "Tools": {
+    "title": "Les outils que j’utilise",
+    "description": "Je passe facilement d’un logiciel de sous-titrage à une plateforme de traduction ou à des outils d’annotation audio, et je livre les fichiers dans le format demandé.",
+    "items": {
+      "subtitleEdit": "Subtitle Edit",
+      "srt": ".srt (UTF-8)",
+      "ted": "Plateforme de traduction TED",
+      "audio": "Outils d’annotation audio",
+      "waveform": "Minutage sur forme d’onde",
+      "asr": "Post-édition ASR",
+      "mtpe": "Post-édition de traduction automatique",
+      "french": "Français FR/CA"
+    }
+  },
+   "Faq": {
+    "title": "Bon à savoir",
+    "items": {
+      "languages": {
+        "question": "Quelles langues proposez-vous ?",
+        "answer": "Je traduis et sous-titre de l’anglais vers le français. Je réalise également des transcriptions audio en français (y compris en français canadien) et en anglais."
+      },
+      "deliver": {
+        "question": "Quels types de fichiers livrez-vous ?",
+        "answer": "Des fichiers de sous-titres tels que les .srt, des transcriptions intégrales ou épurées avec horodatage, ainsi que des traductions révisées. Indiquez-moi votre format et votre guide de style, et je les respecterai."
+      },
+      "review": {
+        "question": "Pouvez-vous réviser un travail déjà réalisé ?",
+        "answer": "Oui. Le contrôle qualité des sous-titres, la relecture des transcriptions et la révision linguistique de contenus en français occupent une place importante dans mon travail."
+      },
+      "agencies": {
+        "question": "Travaillez-vous avec des agences ?",
+        "answer": "Oui. J’ai travaillé avec des agences de traduction et des prestataires de services linguistiques. Je peux facilement intégrer vos processus et utiliser vos outils."
+      },
+      "comics": {
+        "question": "Prenez-vous en charge les bandes dessinées et la localisation de textes ?",
+        "answer": "Oui. Je traduis des bandes dessinées en adaptant le français à l’espace disponible dans chaque bulle. Je réalise également la relecture et la post-édition de traductions automatiques."
+      },
+      "start": {
+        "question": "Comment démarrer un projet ?",
+        "answer": "Envoyez-moi votre fichier ou une courte description, les langues concernées et votre échéance. Je vous répondrai en vous expliquant comment je peux vous aider."
+      }
     }
   }
 }

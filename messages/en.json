@@ -311,5 +311,105 @@
       "words": "Words translated EN → FR",
       "ted": "TED Talks subtitled"
     }
+  },
+  "ContentTypes": {
+    "eyebrow": "Formats and stories",
+    "title": "Content I’ve worked on",
+    "intro": "Different formats call for different voices, from a cartoon’s jokes to a talk’s big ideas.",
+    "items": {
+      "animation": {
+        "title": "Animated series",
+        "description": "Fast, funny dialogue and song cues with tight timing."
+      },
+      "education": {
+        "title": "Educational materials",
+        "description": "Clear, accurate French for learners."
+      },
+      "film": {
+        "title": "Film excerpts",
+        "description": "Subtitles that respect tone and subtext."
+      },
+      "talks": {
+        "title": "Talks and TED",
+        "description": "Ideas worth spreading, in natural spoken French."
+      },
+      "audio": {
+        "title": "Audio recordings",
+        "description": "Interviews and discussions, labelled by speaker."
+      },
+      "comics": {
+        "title": "Comics and promos",
+        "description": "Speech bubbles and short brand videos, adapted for French audiences."
+      }
+    }
+  },
+  "WhyWork": {
+    "title": "Why work with me",
+    "items": {
+      "quality": {
+        "title": "Detail-minded QA",
+        "description": "I check timing, line length, reading speed and consistency before anything leaves my desk."
+      },
+      "formats": {
+        "title": "Many formats",
+        "description": "Subtitles, transcripts, translations, comics and AI language evaluation, all from one person."
+      },
+      "tools": {
+        "title": "Tool fluent",
+        "description": "Subtitle Edit, the TED platform and audio annotation tools are part of my daily workflow."
+      },
+      "remote": {
+        "title": "Remote ready",
+        "description": "I work with agencies and language providers across time zones, with clear communication."
+      }
+    }
+  },
+  "CtaBanner": {
+    "title": "Have a video, a talk or a comic that needs French?",
+    "description": "Send me the file and the deadline. I’ll tell you how I can help.",
+    "button": "Start a project"
+  },
+   "Tools": {
+    "title": "The tools I work in",
+    "description": "I’m comfortable moving between subtitle editors, translation platforms and audio annotation tools, and delivering in the format you need.",
+    "items": {
+      "subtitleEdit": "Subtitle Edit",
+      "srt": ".srt (UTF-8)",
+      "ted": "TED translation platform",
+      "audio": "Audio tagging tools",
+      "waveform": "Waveform timing",
+      "asr": "ASR post-editing",
+      "mtpe": "MTPE",
+      "french": "FR/CA French"
+    }
+  },
+  "Faq": {
+    "title": "Good to know",
+    "items": {
+      "languages": {
+        "question": "Which languages do you work in?",
+        "answer": "I translate and subtitle from English into French, and I transcribe French audio (including Canadian French) as well as English audio."
+      },
+      "deliver": {
+        "question": "What do you deliver?",
+        "answer": "Subtitle files such as .srt, clean or full verbatim transcripts with timestamps, and reviewed translations. Tell me your format and style guide and I’ll follow it."
+      },
+      "review": {
+        "question": "Can you review work someone else has done?",
+        "answer": "Yes. Subtitle QA, transcript proofreading and linguistic review of French content are a big part of my work."
+      },
+      "agencies": {
+        "question": "Do you work with agencies?",
+        "answer": "Yes. I’ve worked with translation agencies and language service providers, and I’m happy to join your existing workflow and tools."
+      },
+      "comics": {
+        "question": "Do you handle comics and text localization?",
+        "answer": "Yes. I translate comics so the French fits each speech bubble, and I proofread and post-edit machine translation."
+      },
+      "start": {
+        "question": "How do we start?",
+        "answer": "Send me the file or a short description, the languages, and your deadline. I’ll reply with how I can help."
+      }
+    }
   }
 }
