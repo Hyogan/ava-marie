@@ -252,5 +252,64 @@
         ]
       }
     ]
+  },
+  "Comics": {
+    "eyebrow": "Comics translation:",
+    "title": "I Love Yoo",
+    "description": "Drag across a panel to translate it. Eleven panels of banter taken from English into spoken, natural French, within the space each speech bubble allows.",
+    "french": "French",
+    "english": "English",
+    "sliderLabel": "Reveal the French or English version of the panel",
+    "previous": "Previous",
+    "next": "Next",
+    "panelCount": "Panel {current} of {total}",
+    "englishAlt": "Original English comic panel {panel}",
+    "frenchAlt": "French translation of comic panel {panel}",
+    "disclaimer": "An independent, non-commercial translation exercise using excerpts from the webcomic I Love Yoo. Not an official or authorized translation, and not affiliated with the creator or rights holders."
+  },
+  "Experience": {
+    "title": "Where I’ve put my skills to work",
+    "intro": "A selection of my professional experience.",
+    "illustrationAlt": "Illustration of a video player showing Hello and Bonjour subtitles",
+    "featured": {
+      "period": "2026 – Present",
+      "role": "French Subtitler, QA & Editor",
+      "company": "Mars Translation, remote",
+      "description": "Linguistic QA, revision and editing of French subtitles for educational content and animated series including Smiling Friends and Adventure Time. I handle spotting, timing, CPS and subtitle QC."
+    },
+    "roles": {
+      "fuzu": {
+        "period": "2025 – 2026",
+        "role": "French Transcriptionist & Reviewer",
+        "company": "Fuzu",
+        "location": "remote",
+        "description": "Transcribed and edited 700+ French audio files from scratch. Performed speaker diarization and ID, emotion tagging, review, ASR and formatting harmonization."
+      },
+      "gotranscript": {
+        "period": "2026",
+        "role": "French Transcriber & Reviewer",
+        "company": "GoTranscript",
+        "description": "Delivered 100+ French (FR/CA) transcription and revision projects: full and clean verbatim transcripts, timestamping, formatting, proofreading and QA."
+      },
+      "ted": {
+        "period": "2026",
+        "role": "Volunteer Subtitle Translator",
+        "company": "TED Translators",
+        "description": "Translated, synced and reviewed EN–FR subtitles for about 10 TED Talks, keeping dialogue natural and the localization accurate."
+      },
+      "elitetrans": {
+        "period": "2024 – Present",
+        "role": "Linguistic Contractor",
+        "company": "EliteTrans Agency",
+        "description": "Transcribed 150+ French and 70+ English audio files and delivered a 35,000-word EN→FR translation project."
+      }
+    },
+    "stats": {
+      "fuzu": "French audio files transcribed at Fuzu",
+      "goTranscript": "GoTranscript projects delivered",
+      "eliteFrench": "French files for EliteTrans",
+      "words": "Words translated EN → FR",
+      "ted": "TED Talks subtitled"
+    }
   }
 }

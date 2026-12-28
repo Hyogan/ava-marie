@@ -253,3 +253,20 @@ h6 {
     transform: scaleX(1);
   }
 }
+
+
+@keyframes experience-marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.experience-marquee {
+  animation: experience-marquee 34s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .experience-marquee {
+    animation: none;
+  }
+}

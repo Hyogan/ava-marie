@@ -252,5 +252,64 @@
         ]
       }
     ]
+  },
+  "Comics": {
+    "eyebrow": "Traduction de comics :",
+    "title": "I Love Yoo",
+    "description": "Fais glisser le curseur sur une planche pour découvrir sa traduction. Onze extraits de dialogues adaptés de l’anglais vers un français naturel et vivant, en respectant l’espace disponible dans chaque bulle.",
+    "french": "Français",
+    "english": "Anglais",
+    "sliderLabel": "Afficher la version française ou anglaise de la planche",
+    "previous": "Précédent",
+    "next": "Suivant",
+    "panelCount": "Planche {current} sur {total}",
+    "englishAlt": "Planche originale en anglais numéro {panel}",
+    "frenchAlt": "Traduction française de la planche numéro {panel}",
+    "disclaimer": "Exercice de traduction indépendant et non commercial utilisant des extraits du webcomic I Love Yoo. Cette traduction n’est ni officielle ni autorisée et n’est pas affiliée à la créatrice ou aux ayants droit."
+  },
+    "Experience": {
+    "title": "Là où j’ai mis mes compétences en pratique",
+    "intro": "Un aperçu de mon expérience professionnelle.",
+    "illustrationAlt": "Illustration d’un lecteur vidéo affichant les sous-titres Hello et Bonjour",
+    "featured": {
+      "period": "2026 – Aujourd’hui",
+      "role": "Sous-titreuse française, QA et réviseuse",
+      "company": "Mars Translation, à distance",
+      "description": "Contrôle qualité linguistique, révision et édition de sous-titres français pour des contenus éducatifs et des séries animées, notamment Smiling Friends et Adventure Time. Je m’occupe du repérage, du minutage, du CPS et du contrôle qualité des sous-titres."
+    },
+    "roles": {
+      "fuzu": {
+        "period": "2025 – 2026",
+        "role": "Transcriptrice et réviseuse française",
+        "company": "Fuzu",
+        "location": "à distance",
+        "description": "Transcription et révision de plus de 700 fichiers audio en français, réalisés à partir des enregistrements originaux. Identification des locuteurs, diarisation, annotation des émotions, révision, utilisation de l’ASR et harmonisation du formatage."
+      },
+      "gotranscript": {
+        "period": "2026",
+        "role": "Transcriptrice et réviseuse française",
+        "company": "GoTranscript",
+        "description": "Réalisation de plus de 100 projets de transcription et de révision en français (FR/CA) : verbatim intégral et épuré, horodatage, mise en forme, relecture et contrôle qualité."
+      },
+      "ted": {
+        "period": "2026",
+        "role": "Traductrice bénévole de sous-titres",
+        "company": "TED Translators",
+        "description": "Traduction, synchronisation et révision de sous-titres anglais-français pour une dizaine de conférences TED, en veillant au naturel des dialogues et à la précision de la localisation."
+      },
+      "elitetrans": {
+        "period": "2024 – Aujourd’hui",
+        "role": "Prestataire linguistique",
+        "company": "EliteTrans Agency",
+        "description": "Transcription de plus de 150 fichiers audio en français et de plus de 70 en anglais, ainsi que réalisation d’un projet de traduction de 35 000 mots de l’anglais vers le français."
+      }
+    },
+    "stats": {
+      "fuzu": "Fichiers audio français transcrits chez Fuzu",
+      "goTranscript": "Projets réalisés pour GoTranscript",
+      "eliteFrench": "Fichiers français pour EliteTrans",
+      "words": "Mots traduits de l’anglais vers le français",
+      "ted": "Conférences TED sous-titrées"
+    }
   }
 }

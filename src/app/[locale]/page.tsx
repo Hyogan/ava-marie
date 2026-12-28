@@ -6,6 +6,9 @@ import { SubtitleDemo } from "@/components/sections/subtitle-demo";
 import { ServicesSection } from "@/components/sections/services-section";
 import { ProcessSection } from "@/components/sections/process-section";
 import SelectedWorkSection from "@/components/sections/selected-work-section";
+import ComicsSection from "@/components/sections/comics-section";
+import ExperienceSection from "@/components/sections/experience-section";
+
 export default function HomePage() {
   
   return (
@@ -19,6 +22,9 @@ export default function HomePage() {
         <ServicesSection />
         <ProcessSection />
         <SelectedWorkSection />
+        <ComicsSection />
+        <ExperienceSection />
+        
       </main>
     </>
   );
